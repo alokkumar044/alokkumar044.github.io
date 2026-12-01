@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alok Kumar – Financial Crime & AML Professional</title>
+<meta name="description" content="Senior Financial Crime Analyst with 7+ years in AML, KYC/EDD, sanctions screening and transaction investigations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f7;--surface:#ffffff;--ink:#17292e;--muted:#54676b;--line:#d8e3e3;
+  --brand:#2a6b6d;--brand-ink:#ffffff;--soft:#e4f0ef;--band:#1f4f52;--band-ink:#eef6f5;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1819;--surface:#142324;--ink:#e5eeee;--muted:#9bb0b1;--line:#233638;
+    --brand:#7cc4c0;--brand-ink:#0e1819;--soft:#17302f;--band:#12302f;--band-ink:#e5eeee;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1819;--surface:#142324;--ink:#e5eeee;--muted:#9bb0b1;--line:#233638;
+  --brand:#7cc4c0;--brand-ink:#0e1819;--soft:#17302f;--band:#12302f;--band-ink:#e5eeee;
+  color-scheme:dark;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;margin:0}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--ink);text-decoration:none}
+nav{display:flex;align-items:center;gap:22px}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:500}
+nav a:hover{color:var(--ink)}
+.toggle{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;width:38px;height:38px;cursor:pointer;font-size:1rem}
+.toggle:hover{background:var(--soft)}
+@media (max-width:720px){nav .hide-sm{display:none}}
+
+/* hero */
+.hero{padding:72px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.1rem);letter-spacing:-.01em}
+.role{font-family:var(--serif);font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--brand);margin:10px 0 22px}
+.lede{font-size:1.1rem;color:var(--muted);max-width:56ch;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:.98rem;border:1.5px solid var(--brand)}
+.btn.primary{background:var(--brand);color:var(--brand-ink)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{color:var(--brand);background:transparent}
+.btn.ghost:hover{background:var(--soft)}
+.focus{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
+.focus h2{font-size:1.15rem;margin-bottom:14px}
+.focus ul{list-style:none;margin:0;padding:0}
+.focus li{padding:11px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.98rem}
+.focus li:first-child{border-top:0;padding-top:0}
+.focus strong{color:var(--ink);font-weight:600;display:block}
+@media (max-width:860px){.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:36px}}
+@media (prefers-reduced-motion:no-preference){
+  .hero-grid{animation:rise .7s ease-out both}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+
+/* impact */
+.impact{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
+.impact-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.fig{padding:30px 24px;border-left:1px solid var(--line)}
+.fig:first-child{border-left:0;padding-left:0}
+.fig b{display:block;font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--brand);font-weight:600}
+.fig span{display:block;margin-top:10px;color:var(--muted);font-size:.95rem;line-height:1.45}
+@media (max-width:760px){
+  .impact-grid{grid-template-columns:1fr 1fr}
+  .fig{padding:24px 16px;border-top:1px solid var(--line)}
+  .fig:nth-child(1),.fig:nth-child(2){border-top:0}
+  .fig:nth-child(odd){border-left:0;padding-left:0}
+}
+
+/* sections */
+section{padding:72px 0}
+.sec-head{margin-bottom:36px;max-width:60ch}
+.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.4rem)}
+.sec-head p{color:var(--muted);margin:10px 0 0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{margin:0 0 16px;max-width:62ch}
+@media (max-width:800px){.about{grid-template-columns:1fr;gap:12px}}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.job{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:0 0 44px;position:relative}
+.job::before{content:"";position:absolute;left:200px;top:8px;bottom:-8px;width:1px;background:var(--line);transform:translateX(16px)}
+.job:last-child::before{display:none}
+.job::after{content:"";position:absolute;left:200px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--brand);transform:translateX(11px);box-shadow:0 0 0 4px var(--bg)}
+.when{color:var(--muted);font-size:.93rem;padding-top:2px}
+.when strong{display:block;color:var(--ink);font-weight:600}
+.what{padding-left:34px}
+.what h3{font-size:1.3rem}
+.what .co{color:var(--brand);font-weight:600;margin:2px 0 12px}
+.what ul{margin:0;padding-left:18px}
+.what li{margin-bottom:8px;max-width:68ch}
+.what li::marker{color:var(--brand)}
+@media (max-width:760px){
+  .job{grid-template-columns:1fr;gap:6px;padding-left:28px}
+  .job::before{left:4px;transform:none}
+  .job::after{left:0;transform:none}
+  .what{padding-left:0}
+}
+
+/* skills */
+.skills{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+dl.sk{margin:0;display:grid;grid-template-columns:220px 1fr;gap:0 32px}
+dl.sk dt{font-family:var(--serif);font-weight:600;font-size:1.1rem;padding:18px 0;border-top:1px solid var(--line)}
+dl.sk dd{margin:0;padding:18px 0;border-top:1px solid var(--line);color:var(--muted)}
+dl.sk dt:first-of-type,dl.sk dt:first-of-type+dd{border-top:0}
+@media (max-width:700px){dl.sk{grid-template-columns:1fr}dl.sk dt{padding-bottom:0;border-top:1px solid var(--line)}dl.sk dd{border-top:0;padding-top:4px}dl.sk dt:first-of-type{border-top:0}}
+
+/* credentials */
+.cred{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cred h3{font-size:1.4rem;margin-bottom:14px}
+.cred ul{list-style:none;margin:0;padding:0}
+.cred li{padding:12px 0;border-top:1px solid var(--line)}
+.cred li small{display:block;color:var(--muted);font-size:.92rem}
+@media (max-width:760px){.cred{grid-template-columns:1fr;gap:36px}}
+
+/* contact */
+.contact{background:var(--band);color:var(--band-ink);padding:72px 0}
+.contact h2{font-size:clamp(1.8rem,3.6vw,2.4rem);margin-bottom:12px}
+.contact p{max-width:56ch;margin:0 0 28px;opacity:.92}
+.contact .btn.primary{background:var(--band-ink);color:var(--band);border-color:var(--band-ink)}
+.contact .btn.ghost{color:var(--band-ink);border-color:var(--band-ink)}
+.contact .btn.ghost:hover{background:rgba(255,255,255,.1)}
+footer{padding:24px 0;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Alok Kumar</a>
+    <nav aria-label="Main">
+      <a class="hide-sm" href="#about">About</a>
+      <a class="hide-sm" href="#experience">Experience</a>
+      <a class="hide-sm" href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button class="toggle" id="theme" type="button" aria-label="Switch between light and dark theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Alok Kumar</h1>
+        <p class="role">Senior Financial Crime Analyst</p>
+        <p class="lede">I help banks and fintechs spot and stop money laundering. Over 7 years I have investigated suspicious activity, filed reports with regulators, and built calmer, faster ways for teams to review alerts.</p>
+        <div class="btns">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="#experience">See my experience</a>
+        </div>
+      </div>
+      <aside class="focus" aria-label="Areas of focus">
+        <h2>What I work on</h2>
+        <ul>
+          <li><strong>AML and transaction investigations</strong>Alert review, SAR/STR filing, virtual asset monitoring</li>
+          <li><strong>KYC and enhanced due diligence</strong>High-risk customers, periodic reviews, remediation</li>
+          <li><strong>Screening</strong>Sanctions, PEP and adverse media</li>
+          <li><strong>Team and process leadership</strong>Mentoring analysts, improving controls</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <div class="impact">
+    <div class="wrap impact-grid">
+      <div class="fig"><b>24%</b><span>faster alert review after automating with AI-assisted workflows</span></div>
+      <div class="fig"><b>20%</b><span>improvement in case closure efficiency through better procedures</span></div>
+      <div class="fig"><b>15%</b><span>fewer repeat alerts after recommending control changes</span></div>
+      <div class="fig"><b>100%</b><span>accuracy rate on SAR submissions to AUSTRAC</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head"><h2>About me</h2></div>
+      <div class="about">
+        <div>
+          <p>I work in financial crime compliance, where careful judgement protects both customers and the wider financial system. My work spans global banks and fintech: Wells Fargo, Commonwealth Bank of Australia and Revolut, plus leading Indian banks before that.</p>
+          <p>I like turning complex risks into clear, practical steps, whether that means a well-documented investigation, a sharper monitoring rule, or a short session that helps a colleague spot red flags sooner.</p>
+        </div>
+        <div>
+          <p>I keep up with emerging threats, including crypto-related laundering, terrorist financing and changing sanctions regimes, and I enjoy working with business, risk and legal teams to find solutions that hold up under regulatory scrutiny.</p>
+          <p>I am based in Bengaluru, India, and open to opportunities abroad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head"><h2>Experience</h2><p>Six roles across banking and fintech, newest first.</p></div>
+      <ol class="timeline">
+        <li class="job">
+          <div class="when"><strong>Mar 2025 – Present</strong>Bengaluru, India</div>
+          <div class="what">
+            <h3>Senior Financial Crime Analyst</h3>
+            <p class="co">Wells Fargo, Financial Crimes Compliance</p>
+            <ul>
+              <li>Led the rollout of Copilot to automate alert review, owning the integration end to end and improving review efficiency by 24%.</li>
+              <li>Ran day-to-day operations of the AML compliance programme in line with regulatory standards.</li>
+              <li>Mentored analysts to keep investigation quality and accuracy consistent, and oversaw the SAR/STR process with internal and external stakeholders.</li>
+              <li>Advised senior management on emerging compliance issues and introduced procedural changes that improved case closure efficiency by 20%.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="when"><strong>Oct 2022 – Mar 2025</strong>Bengaluru, India</div>
+          <div class="what">
+            <h3>Financial Crime Analyst</h3>
+            <p class="co">Commonwealth Bank of Australia, Financial Crime Operations</p>
+            <ul>
+              <li>Investigated suspected money laundering and fraud, including virtual asset transactions, and submitted SARs to AUSTRAC with 100% accuracy.</li>
+              <li>Recommended control enhancements that reduced repeat alert rates by 15%.</li>
+              <li>Worked with Compliance and Risk to strengthen transaction monitoring models and wrote SOPs for virtual currencies.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="when"><strong>Mar 2022 – Jun 2022</strong>London, UK (remote)</div>
+          <div class="what">
+            <h3>Financial Crime Specialist</h3>
+            <p class="co">Revolut, Financial Investigation Unit</p>
+            <ul>
+              <li>Analysed high-risk wire, FX and digital product transactions to identify suspicious patterns.</li>
+              <li>Supported SAR drafting and regulatory filings with a 98% quality score.</li>
+              <li>Performed sanctions, PEP and adverse media screening to EEA and FCA standards.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="when"><strong>Oct 2021 – Jan 2022</strong>Bengaluru, India</div>
+          <div class="what">
+            <h3>AML Analyst</h3>
+            <p class="co">Kotak Mahindra Bank, Risk &amp; Compliance</p>
+            <ul>
+              <li>Carried out onboarding and enhanced due diligence for high-risk customers.</li>
+              <li>Implemented AML/CTF controls aligned with RBI and FIU-IND standards and contributed to refining internal procedures.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="when"><strong>Dec 2019 – Dec 2020</strong>Bengaluru, India</div>
+          <div class="what">
+            <h3>AML Analyst</h3>
+            <p class="co">Ujjivan Small Finance Bank, Risk &amp; Compliance</p>
+            <ul>
+              <li>Monitored transactions to detect and escalate unusual activity.</li>
+              <li>Delivered internal AML awareness sessions that improved analyst performance, and worked with compliance and legal on fraud prevention.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="when"><strong>Jun 2017 – Mar 2019</strong>Patna, India</div>
+          <div class="what">
+            <h3>KYC Analyst</h3>
+            <p class="co">HDFC Bank, Risk &amp; Compliance</p>
+            <ul>
+              <li>Verified KYC and completed due diligence for retail and SME accounts.</li>
+              <li>Supported periodic reviews and remediation of client documents to meet RBI norms, and escalated high-risk findings promptly.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <div class="wrap">
+      <div class="sec-head"><h2>Skills</h2></div>
+      <dl class="sk">
+        <dt>Due diligence</dt><dd>KYC, customer due diligence, enhanced due diligence, periodic reviews, remediation</dd>
+        <dt>Screening</dt><dd>Sanctions, PEP and adverse media screening</dd>
+        <dt>Investigations</dt><dd>Transaction monitoring, SAR/STR drafting and filing, fraud and money laundering cases, virtual asset AML</dd>
+        <dt>Controls and governance</dt><dd>Financial crime control frameworks, RCSA and NAPA, operational risk management, regulatory compliance</dd>
+        <dt>Leadership</dt><dd>Analyst mentoring and quality checks, AML training sessions, collaboration with business, risk and legal teams</dd>
+        <dt>Regulators worked with</dt><dd>AUSTRAC (Australia), FCA and EEA standards (UK and Europe), RBI and FIU-IND (India)</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="wrap cred">
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>Financial Crime Investigations<small>Griffith University, Australia</small></li>
+          <li>AML Compliance in Practice: Suspicious Activity Reports<small>Udemy</small></li>
+          <li>Financial Globalization &amp; Capital Flows<small>Asian Development Bank Institute</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li>Post Graduate Diploma in Banking and Finance<small>Times Professional Learning, Mumbai</small></li>
+          <li>Bachelor of Arts in Economics<small>Magadh University, Patna</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <div class="wrap">
+      <h2>Let’s talk</h2>
+      <p>I’m open to senior AML and financial crime roles with international banks, payment firms and fintechs. The quickest way to reach me is by email or LinkedIn.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:alokmehtaa9@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/alok-kumar-b163a6a3/" target="_blank" rel="noopener">View LinkedIn profile</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">© Alok Kumar. All rights reserved.</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById("theme");
+  try{var saved=localStorage.getItem("theme");if(saved==="light"||saved==="dark"){root.setAttribute("data-theme",saved);}}catch(e){}
+  btn.addEventListener("click",function(){
+    var cur=root.getAttribute("data-theme");
+    if(!cur){cur=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}
+    var next=cur==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
